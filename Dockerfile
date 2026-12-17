@@ -13,7 +13,7 @@ RUN echo "Building ${MITHRIL_VERSION}..." \
     && test "$(git rev-parse HEAD)" = "${MITHRIL_VERSION}" \
     && cargo build --release -p mithril-signer
 
-FROM ghcr.io/blinklabs-io/cardano-configs:20261204-1@sha256:7a537284b1190fcfb6214b96daf342a700f0f6d435751b0fb0cfca09303c810e AS cardano-configs
+FROM ghcr.io/blinklabs-io/cardano-configs:20261216-1@sha256:8d25e4008d0cf0642eb25b793ce251765ca63c4bc456a76542863084313c53de AS cardano-configs
 
 FROM debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e AS mithril-signer
 COPY --from=rustbuilder /code/mithril/target/release/mithril-signer /bin/
