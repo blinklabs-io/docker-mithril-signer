@@ -1,7 +1,7 @@
 FROM rust:bookworm@sha256:9181b56c2a21ab1d5e73cffe04fc762426d30aa7fac3c91141dd033f49a7fc8b AS rustbuilder
 # Full upstream commit SHA
-# e85df3ddc52b528c7b9ddbdddf1941fec6d5f348 (2642.0)
-ARG MITHRIL_VERSION=e85df3ddc52b528c7b9ddbdddf1941fec6d5f348
+# bf2724d8e4f000b01814c84dbceb0ab25dca714c (2650.0)
+ARG MITHRIL_VERSION=bf2724d8e4f000b01814c84dbceb0ab25dca714c
 ENV MITHRIL_VERSION=${MITHRIL_VERSION}
 WORKDIR /code
 RUN echo "Building ${MITHRIL_VERSION}..." \
